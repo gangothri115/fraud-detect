@@ -1,0 +1,27 @@
+# Generated Base64 audio samples
+*_base64.txt
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Datasets and audio
+dataset/
+*.mp3
+*.wav
+
+# Sensitive files
+.env
+.env.*
+
+# IDE and system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log

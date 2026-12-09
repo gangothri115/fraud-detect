@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+joblib
+librosa
+numpy
+pandas
+scikit-learn
+scipy
+reportlab
+soundfile
+requests
+matplotlib
